@@ -1,0 +1,33 @@
+PETIT LAPIN - INSTALLATION SUR IPHONE
+
+Cette archive contient une Progressive Web App (PWA). Elle doit être publiée sur une adresse HTTPS avant l'installation.
+
+OPTION SIMPLE AVEC GITHUB PAGES
+1. Sur un ordinateur, décompressez l'archive.
+2. Créez un compte sur https://github.com si nécessaire.
+3. Créez un nouveau dépôt public nommé petit-lapin.
+4. Importez dans le dépôt tous les fichiers contenus dans le dossier petit-lapin.
+5. Dans le dépôt, ouvrez Settings > Pages.
+6. Sous Build and deployment, choisissez Deploy from a branch, puis main et /(root). Enregistrez.
+7. Après une à trois minutes, ouvrez l'adresse indiquée par GitHub Pages, typiquement https://VOTRE-NOM.github.io/petit-lapin/
+8. Sur l'iPhone, ouvrez cette adresse dans Safari.
+9. Touchez Partager > Sur l'écran d'accueil. Activez Ouvrir comme app, puis touchez Ajouter.
+
+UTILISATION
+- Maintenez le bouton Parent pendant 1,5 seconde pour régler le coucher, le réveil et les transitions.
+- Au coucher, branchez l'iPhone, ouvrez Petit Lapin, touchez Plein écran, puis Commencer le coucher.
+- Désactivez temporairement le verrouillage automatique: Réglages > Luminosité et affichage > Verrouillage automatique > Jamais.
+- Réactivez votre réglage habituel le matin.
+
+LIMITES IOS
+Une web-app ne peut pas garantir une animation ou un son si iOS verrouille l'écran, ferme l'application ou active un mode d'économie agressif. L'application doit donc rester ouverte à l'écran. Pour un réveil sonore garanti en arrière-plan, créez aussi une alarme dans l'app Horloge.
+
+CONFIDENTIALITE
+Aucune donnée n'est transmise. Les réglages restent dans le stockage local de l'iPhone. Une fois ouverte une première fois, l'application peut fonctionner sans connexion grâce au cache hors ligne.
+
+SOURCE VISUELLE
+Visuals in this file were generated with Microsoft Copilot.
+
+VERSION 2
+Le coucher du soleil est reglable de 1 a 60 minutes. Une fois le soleil couche, la lune se leve en 3 secondes, puis le lapin apparait endormi dans son lit.
+Visuals in this file were generated with Microsoft Copilot.
